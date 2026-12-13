@@ -1,4 +1,43 @@
+# Supermar![Supermart Grocery Sales Dashboard Banner](assets/banner.svg)
+
 # Supermart Grocery Sales Dashboard
+
+**Live Dashboard:** [https://punith2412.github.io/supermart-grocery-sales-dashboard/](https://punith2412.github.io/supermart-grocery-sales-dashboard/)
+
+**Student:** PUNITH KUMAR PATIL M  
+**Tool used:** Microsoft Excel & Interactive Web Showcase
+
+---
+
+## Dashboard Preview
+
+![Supermart Grocery Sales Dashboard Preview](assets/preview.svg)
+
+![Excel Dashboard Screenshot](screenshots/dashboard.png)
+
+---
+
+## 1. Project Overview
+
+This project delivers a clear, management-friendly sales dashboard for Supermart's grocery business.
+
+The dashboard is designed for **Ram** to present to the management team. It consolidates Sales, Profit, Product & Category performance, Discount impact, and Geographic performance into one easy-to-understand view so that leadership can quickly assess business health and take decisions without examining the full dataset.
+
+---
+
+## 2. Dataset
+
+| Attribute | Details |
+|-----------|---------|
+| Total Orders | 9,994 |
+| Columns | 11 |
+
+---
+
+## 3. Live Web Dashboard
+
+Explore the interactive showcase and KPIs live on GitHub Pages:  
+👉 **[Launch Supermart Grocery Sales Dashboard](https://punith2412.github.io/supermart-grocery-sales-dashboard/)**t Grocery Sales Dashboard
 
 **Student:** PUNITH KUMAR PATIL M  
 **Tool used:** Microsoft Excel
